@@ -51,3 +51,7 @@ assets/js/        common.js (navigation, quizzes, step reveal, answer checks)
 ```
 
 All text uses **Calibri**. On devices without Calibri installed, the pages load Carlito (a free, metric-compatible equivalent) from Google Fonts — the only external resource.
+
+## License
+
+These resources are shared under the following Creative Commons License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
